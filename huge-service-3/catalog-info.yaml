@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: huge-service-3-docs
+  annotations:
+    backstage.io/techdocs-ref: url:https://github.com/FernandoHenriqueSilva/backstage-techdocs-example-massa/tree/main/huge-service-3
+spec:
+  type: service
+  lifecycle: experimental
+  owner: team-platform
